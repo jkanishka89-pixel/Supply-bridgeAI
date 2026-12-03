@@ -1,0 +1,4 @@
+owner,kind,product,category,quantity,unit,location,best_before,urgency,price,distance_km,notes
+Avadi Farm,Supply,Tomato,Food & agriculture,100,kg,Avadi,2026-12-05,Urgent,₹20/kg,5,Fresh harvest; pickup by evening
+Community Kitchen,Demand,Tomato,Food & agriculture,70,kg,Avadi,,Urgent,Free / donation,,Needs produce for meal preparation
+Local Shop,Demand,Tomato,Food & agriculture,20,kg,Poonamallee,,Normal,Negotiable,,Regular stock requirement
